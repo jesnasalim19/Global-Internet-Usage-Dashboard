@@ -18,9 +18,9 @@ This project analyzes global internet usage trends using interactive visualizati
 - Data Visualization Techniques
 
 ## 📷 Dashboard Preview
-Global_Internet_Usage.png
-Global_Internet_Usage.mp4
-https://lookerstudio.google.com/reporting/28fb152c-07cd-4c43-b5fe-8bf7bc10a8f7
+- Global_Internet_Usage.png
+- Global_Internet_Usage.mp4
+- https://lookerstudio.google.com/reporting/28fb152c-07cd-4c43-b5fe-8bf7bc10a8f7
 
 ## 📁 Dataset
 global_internet_usage_dataset.csv
